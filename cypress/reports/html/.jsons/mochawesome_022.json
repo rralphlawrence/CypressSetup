@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-01-18T05:32:59.085Z",
+    "end": "2025-01-18T05:33:10.338Z",
+    "duration": 11253,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ece90da0-ede2-4a09-a525-7020ec2c339c",
+      "title": "",
+      "fullFile": "cypress\\integration\\examples\\Test6.js",
+      "file": "cypress\\integration\\examples\\Test6.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "97718740-174c-450e-a6b8-f24232859aa3",
+          "title": "Cypress Example Test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "My third Test",
+              "fullTitle": "Cypress Example Test My third Test",
+              "timedOut": null,
+              "duration": 10024,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": "{\n  \"title\": \"cypress-mochawesome-reporter-videos-passed\",\n  \"value\": \"cypress\\\\integration\\\\examples\\\\Test6.js\"\n}",
+              "code": "cy.visit('https://rahulshettyacademy.com/AutomationPractice/');\ncy.get('#opentab').then(function (el) {\n  var url = el.prop('href');\n  cy.visit(url);\n  cy.origin(url, function () {\n    cy.get(\".navbar-nav a[href*='about']\").click();\n  });\n});",
+              "err": {},
+              "uuid": "30ea9e77-6b01-45da-a038-b26fc0c5427c",
+              "parentUUID": "97718740-174c-450e-a6b8-f24232859aa3",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "30ea9e77-6b01-45da-a038-b26fc0c5427c"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 10024,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

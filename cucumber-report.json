@@ -1,0 +1,192 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "ecommerce-end-to-end-validation;deliver-ecommerce-products",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Deliver ecommerce products",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I open Ecommerce page",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 543000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I login to application",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3752000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I add products to cart and checkout",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 348000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "Validate the total price limit",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "select the country submit and verify the purchase",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5438000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "ecommerce-end-to-end-validation;deliver-ecommerce-products-with-different-user",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Deliver ecommerce products with different user",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "I open Ecommerce page",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 365000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "username",
+                      "password"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "rahulshettyacademy",
+                      "learning"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I login to application portal",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4097000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I add products to cart and checkout",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 327000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "Validate the total price limit",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "select the country submit and verify the purchase",
+            "match": {
+              "location": "cypress/integration/examples/BDD/ecommerce/EcommerceStepDef.js:48"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5414000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke",
+            "line": 11
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "ecommerce-end-to-end-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Ecommerce end to end validation",
+    "tags": [],
+    "uri": "cypress\\integration\\examples\\BDD\\ecommerce.feature"
+  }
+]

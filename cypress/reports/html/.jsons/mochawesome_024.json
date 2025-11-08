@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-01-18T05:33:19.331Z",
+    "end": "2025-01-18T05:33:32.210Z",
+    "duration": 12879,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "24566845-dadd-4bfc-ade2-e884bb601ac6",
+      "title": "",
+      "fullFile": "cypress\\integration\\examples\\Test8Framework.js",
+      "file": "cypress\\integration\\examples\\Test8Framework.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "3bad3947-8702-4d90-93f1-91b238373848",
+          "title": "End to end Ecommerce test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Submit order ",
+              "fullTitle": "End to end Ecommerce test Submit order ",
+              "timedOut": null,
+              "duration": 11701,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": "{\n  \"title\": \"cypress-mochawesome-reporter-videos-passed\",\n  \"value\": \"cypress\\\\integration\\\\examples\\\\Test8Framework.js\"\n}",
+              "code": "var productName = this.data.productName;\nthis.homepage.gotoHomePage();\nvar productPage = this.homepage.login(this.data.username, this.data.password);\nproductPage.productValidation();\nproductPage.productLimitation().should('have.length', 4);\nproductPage.selectProduct(productName);\nproductPage.selectFirstProduct();\nvar cartPage = productPage.gotoCart();\ncartPage.sumOfProducts().then(function (sum) {\n  expect(sum).to.be.lessThan(200000);\n});\nvar ConfirmationPage = cartPage.checkoutItems();\nConfirmationPage.submitFormDetails();\nConfirmationPage.getAlertText().contains('Success! Thank you! Your order will be delivered in next few weeks :-).');",
+              "err": {},
+              "uuid": "5b8e46de-ffc6-4f01-8d87-ed00bddebde6",
+              "parentUUID": "3bad3947-8702-4d90-93f1-91b238373848",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "5b8e46de-ffc6-4f01-8d87-ed00bddebde6"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 11701,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress\\reports\\html\\.jsons"
+      },
+      "version": "6.2.0"
+    }
+  }
+}
