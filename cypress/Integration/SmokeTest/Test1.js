@@ -19,7 +19,7 @@
                     }
             }
             ,)
-        
+        //NICE NICE
         cy.get('.brand').should('have.text','GREENKART')
     })
     })
